@@ -1,0 +1,84 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.btnRow {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--text);
+  transition: all 0.18s;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--accent-2);
+  color: var(--accent-2);
+  box-shadow: 0 0 16px var(--glow);
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.primary {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+  box-shadow: 0 4px 20px var(--glow);
+}
+
+.primary:hover:not(:disabled) {
+  filter: brightness(1.15);
+  color: white;
+  box-shadow: 0 6px 28px var(--glow);
+}
+
+.autoActive {
+  background: rgba(108, 92, 231, 0.2);
+  border-color: var(--accent);
+  color: var(--accent-2);
+}
+
+.autoRow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.speedWrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.speedLabel { font-family: var(--mono); font-size: 11px; }
+.speedValue { font-family: var(--mono); font-size: 11px; width: 52px; }
+
+.slider {
+  width: 110px;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
